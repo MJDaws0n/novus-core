@@ -1,0 +1,26 @@
+module core;
+
+fn min(a: i32, b: i32) -> i32 {
+    if (a < b) {
+        return a;
+    }
+    return b;
+}
+
+fn max(a: i32, b: i32) -> i32 {
+    if (a > b) {
+        return a;
+    }
+    return b;
+}
+
+fn abs(val: i32) -> i32 {
+    if (val < 0) {
+        return 0 - val;
+    }
+    return val;
+}
+
+fn string_len(s: str) -> i32 {
+    return 0;
+}
